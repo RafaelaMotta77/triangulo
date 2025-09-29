@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enciclopédia de Triângulos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Triângulos: A Forma Fundamental</h1>
+        <nav>
+            <ul>
+                <li><a href="#lados">Por Lados</a></li>
+                <li><a href="#angulos">Por Ângulos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="explicacao">
+                <h1>Triângulo é um polígono de três lados e três ângulos. Há seis tipos de triângulos e sua classificação depende da disposição dos ângulos internos e das medidas de seus lados.</h1>
+            </div>
+        </section>
+        <br><br>
+        <section id="lados">
+            <h2>Classificação por Lados</h2>
+            <div class="card-container"> 
+                
+                <details class="triangulo-card">
+                    <img src="img/equilatero.png" alt="Diagrama de Triângulo Equilátero">
+                    
+                    <summary>Triângulo Equilátero</summary>
+                    <p>Um triângulo equilátero possui os três lados com a mesma medida de comprimento. Por consequência, todo triângulo equilátero também é equiângulo e acutângulo, pois todos os seus ângulos são iguais a 60°.</p>
+                    
+                    <h4>Como calcular o perímetro:</h4>
+                    <p>O perímetro é a soma das medidas de todos os lados. Como todos os lados são iguais no triângulo equilátero, a fórmula é:</p>    
+                    <p> P=L+L+L, ou simplificadamente:  P=3⋅L </p>
+                    <p>  Onde L é a medida de qualquer um dos lados do triângulo.</p>
+
+                    <h4>Como calcular a área:</h4>
+                    <p>A fórmula específica para a área de um triângulo equilátero é:</p>    
+                    <p> A= L²√3/4</p>
+                    <p>Onde L é a medida do lado do triângulo.</p>
+
+                </details>
+
+                <details class="triangulo-card">
+                    <img src="img/isósceles.png" alt="Diagrama de Triângulo Isósceles">
+                    <summary>Triângulo Isósceles</summary>
+                    <p>Um triângulo isósceles possui dois lados com a mesma medida de comprimento. Por consequência, dois ângulos iguais.</p>
+
+                    <h4>Como calcular o perímetro:</h4>
+                    <p>O perímetro é a soma das medidas dos três lados. Como há dois lados iguais (L):</p>    
+                    <p> P=L+L+b, ou simplificadamente:  P=2L+b </p>
+                    <p>  Onde L é a medida de qualquer um dos lados do triângulo.</p>
+
+                    <h4>Como calcular a área:</h4>
+                    <p>A fórmula para calcular a área de um triângulo isósceles, em função da base (b) e da altura (h), é:</p>    
+                    <p>A = (b × h) / 2</p>
+                    <p>Onde b é a medida da base e h é a altura relativa a essa base.</p>
+                    
+                </details>
+
+                <details class="triangulo-card">
+                    <img src="img/escaleno.png" alt="Diagrama de Triângulo Escaleno">
+                    <summary>Triângulo Escaleno</summary>
+                    <p>Um triângulo é escaleno quando seus três lados possuem medidas de comprimento diferentes. Por consequência, seus três ângulos possuem medidas diferentes.</p>
+                    
+                    <h4>Como calcular o perímetro:</h4>
+                    <p>O perímetro de qualquer triângulo, incluindo o escaleno, é simplesmente a soma das medidas dos três lados distintos:</p>    
+                    <p>P=a+b+c</p>
+                    <p>Onde a, b e c são as medidas dos lados do triângulo.</p>
+
+                    <h4>Como calcular a área:</h4>
+                    <p>Se você souber a medida da base (b) e a altura (h) correspondente a essa base:</p>
+                    <p>A = b x h / 2</p>
+                    
+                </details>
+            </div>
+        </section>
+
+        <section id="angulos">
+            <h2>Classificação por Ângulos</h2>
+            <div class="card-container">
+                
+                <details class="triangulo-card">
+                    <img src="img/acutangulo.png" alt="Diagrama de Triângulo Acutângulo">
+                    <summary>Triângulo Acutângulo</summary>
+                    <p>Um triângulo é acutângulo quando possui os três ângulos agudos, ou seja, com menos de 90°.</p>
+
+                    <h4>Como calcular o perímetro:</h4>
+                    <p>O perímetro de qualquer triângulo é sempre a soma das medidas de seus três lados:</p>    
+                    <p>P=a+b+c</p>
+                    <p>Onde a, b e c são as medidas dos lados do triângulo.</p>
+
+                    <h4>Como calcular a área:</h4>
+                    <p>Se você souber a medida da base (b) e a altura (h) correspondente a essa base:</p>
+                    <p>A = b x h / 2</p>
+
+                </details>
+                
+                <details class="triangulo-card">
+                    <img src="img/retangulo.png" alt="Diagrama de Triângulo Retângulo">
+                    <summary>Triângulo Retângulo</summary>
+                    <p>Um triângulo é retângulo quando possui um ângulo reto, de 90°.</p>
+
+                    <h4>Como calcular o perímetro:</h4>
+                    <p>O perímetro é a soma dos comprimentos de todos os lados:</p>    
+                    <p>P=a+b+c</p>
+                    <p>Cálculo da Hipotenusa (se necessário). Se você souber apenas as medidas dos dois catetos (a e b) e precisar da hipotenusa (c) para calcular o perímetro, você deve usar o Teorema de Pitágoras:</p>
+                    <p>c² = a² + b², c = √a² + b²</p>
+
+                    <h4>Como calcular a área:</h4>
+                    <p>Área é calculada multiplicando-se os dois catetos e dividindo por dois:</p>
+                    <p>A = a x b / 2</p>
+
+                </details>
+
+                 <details class="triangulo-card">
+                    <img src="img/obtusângulo.png" alt="Diagrama de Triângulo Obtusângulo">
+                    <summary>Triângulo Obtusângulo</summary>
+                    <p>Um triângulo é obtusângulo quando possui um ângulo obtuso, ou seja, com mais de 90°.</p>
+
+                    <h4>Como calcular o perímetro:</h4>
+                    <p>O perímetro é sempre a soma das medidas de seus três lados:</p>    
+                    <p>P=a+b+c</p>
+                    <p>Onde a, b e c são as medidas dos lados do triângulo.</p>
+
+                    <h4>Como calcular a área:</h4>
+                    <p>Usando a Base e a Altura (Fórmula Geral)</p>
+                    <p>A = a x b / 2</p>
+
+                </details>
+
+            </div>
+        </section>
+    </main>
+
+</main>
+<br><br><br><br><br>
+<form class="feedback-form">
+    <p>Deixe algum comentário, ou, duvida, sobre a matéria</p>
+    <label for="feedback">comentário</label>
+    <input type="text" id="feedback" placeholder="Digite seu comentário...">
+    <button type="submit">Enviar</button>
+</form><br><br>
+<footer>
+    <p>&copy; 2024 - Projeto de Estudo sobre Triângulos.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+main {
+    flex-grow: 1; 
+    padding: 30px 20px;
+}
+header, footer {
+    background: linear-gradient(135deg, #2c3e50, #1a252f);
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+header h1 {
+    margin-bottom: 12px;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+header nav a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: #3498db;
+    transition: width 0.3s ease;
+}
+
+header nav a:hover {
+    color: #3498db;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+.introducao {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.introducao h2 {
+    border-left: none;
+    padding-left: 0;
+    margin: 0 0 15px;
+    font-size: 1.7rem;
+    color: #34495e;
+}
+
+.explicacao {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+    margin: 20px auto 40px;
+    border-left: 5px solid #3498db; 
+}
+
+.explicacao h1 {
+    font-size: 1.25rem;
+    color: #34495e;
+    margin: 0;
+    font-weight: 400; 
+} 
+
+section h2 {
+    margin: 40px 0 20px;
+    padding-left: 12px;
+    border-left: 6px solid #3498db;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+h4 {
+    margin: 25px 0 10px;
+    font-size: 1.1rem;
+    color: #34495e;
+    font-weight: bold;
+    border-bottom: 1px dashed #ddd; 
+    padding-bottom: 5px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 25px;
+}
+
+.triangulo-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.triangulo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.triangulo-card img {
+    display: none;
+}
+
+.triangulo-card summary {
+    font-weight: bold;
+    font-size: 1.15em;
+    cursor: pointer; 
+    padding: 15px;
+    list-style: none;
+    color: #2c3e50;
+    transition: color 0.3s ease;
+}
+
+.triangulo-card summary:hover {
+    color: #3498db;
+}
+
+.triangulo-card summary::before {
+    content: '▶'; 
+    margin-right: 10px;
+    color: #3498db;
+    transition: transform 0.2s ease-in-out;
+    display: inline-block;
+}
+
+.triangulo-card[open] summary::before {
+    transform: rotate(90deg);
+}
+
+.triangulo-card p {
+    margin: 0;
+    padding: 15px;
+    font-size: 0.95rem;
+    border-top: none; 
+    background: #fafafa;
+}
+
+.triangulo-card p:has(sup) { 
+    font-family: 'Courier New', monospace; 
+    font-size: 1.1em;
+    color: #e74c3c;
+    background: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.feedback-container {
+    padding: 30px 20px; 
+    border-top: 1px solid rgba(255, 255, 255, 0.15); 
+    background-color: rgba(0, 0, 0, 0.1); 
+}
+
+footer p {
+    color: #ecf0f1;
+    margin: 0;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.feedback-container p {
+    font-weight: 500;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.feedback-form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.feedback-form input {
+    padding: 12px 16px; 
+    border-radius: 6px;
+    border: none;
+    min-width: 300px; 
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.feedback-form input:focus {
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.5);
+    outline: none;
+}
+
+.feedback-form button {
+    padding: 12px 25px; 
+    border-radius: 6px;
+    border: none;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (min-width: 768px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .card-container {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: start;
+    }
+    main {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .triangulo-card img {
+        display: block;
+        width: 100%; 
+        height: 180px; 
+        object-fit: contain; 
+        background-color: #f8f9fa; 
+    }
+    .triangulo-card summary {
+        background: linear-gradient(135deg, #3498db, #2980b9);
+        color: white;
+        text-align: center;
+        padding: 18px 12px;
+        font-size: 1.1em;
+    }
+    .triangulo-card summary::before {
+        content: none;
+    }
+    .triangulo-card p {
+        background: #fff;
+        padding: 15px 20px;
+    }
+}
